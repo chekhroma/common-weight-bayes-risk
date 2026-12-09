@@ -1,0 +1,269 @@
+{
+  "grid": 26,
+  "covered_patterns": 147745,
+  "pairwise_intersection_le_1": 32924,
+  "patterns_over_rs": 2209,
+  "checked_binary_splits_max_n": 120,
+  "cases": [
+    {
+      "r": 1,
+      "s": 1,
+      "k": 1,
+      "count": 1,
+      "over_rs": 0,
+      "linear": 1,
+      "max_shapes": 1,
+      "max_linear": 1
+    },
+    {
+      "r": 1,
+      "s": 1,
+      "k": 2,
+      "count": 2,
+      "over_rs": 1,
+      "linear": 1,
+      "max_shapes": 2,
+      "max_linear": 1
+    },
+    {
+      "r": 1,
+      "s": 1,
+      "k": 3,
+      "count": 3,
+      "over_rs": 2,
+      "linear": 1,
+      "max_shapes": 3,
+      "max_linear": 1
+    },
+    {
+      "r": 1,
+      "s": 2,
+      "k": 1,
+      "count": 1,
+      "over_rs": 0,
+      "linear": 1,
+      "max_shapes": 1,
+      "max_linear": 1
+    },
+    {
+      "r": 1,
+      "s": 2,
+      "k": 2,
+      "count": 5,
+      "over_rs": 0,
+      "linear": 2,
+      "max_shapes": 2,
+      "max_linear": 2
+    },
+    {
+      "r": 1,
+      "s": 2,
+      "k": 3,
+      "count": 13,
+      "over_rs": 8,
+      "linear": 2,
+      "max_shapes": 3,
+      "max_linear": 2
+    },
+    {
+      "r": 1,
+      "s": 3,
+      "k": 1,
+      "count": 1,
+      "over_rs": 0,
+      "linear": 1,
+      "max_shapes": 1,
+      "max_linear": 1
+    },
+    {
+      "r": 1,
+      "s": 3,
+      "k": 2,
+      "count": 14,
+      "over_rs": 0,
+      "linear": 4,
+      "max_shapes": 2,
+      "max_linear": 2
+    },
+    {
+      "r": 1,
+      "s": 3,
+      "k": 3,
+      "count": 71,
+      "over_rs": 0,
+      "linear": 5,
+      "max_shapes": 3,
+      "max_linear": 3
+    },
+    {
+      "r": 1,
+      "s": 4,
+      "k": 1,
+      "count": 1,
+      "over_rs": 0,
+      "linear": 1,
+      "max_shapes": 1,
+      "max_linear": 1
+    },
+    {
+      "r": 1,
+      "s": 4,
+      "k": 2,
+      "count": 41,
+      "over_rs": 0,
+      "linear": 8,
+      "max_shapes": 2,
+      "max_linear": 2
+    },
+    {
+      "r": 2,
+      "s": 2,
+      "k": 1,
+      "count": 3,
+      "over_rs": 0,
+      "linear": 3,
+      "max_shapes": 2,
+      "max_linear": 2
+    },
+    {
+      "r": 2,
+      "s": 2,
+      "k": 2,
+      "count": 55,
+      "over_rs": 0,
+      "linear": 20,
+      "max_shapes": 4,
+      "max_linear": 4
+    },
+    {
+      "r": 2,
+      "s": 2,
+      "k": 3,
+      "count": 344,
+      "over_rs": 47,
+      "linear": 20,
+      "max_shapes": 6,
+      "max_linear": 4
+    },
+    {
+      "r": 2,
+      "s": 3,
+      "k": 1,
+      "count": 7,
+      "over_rs": 0,
+      "linear": 7,
+      "max_shapes": 2,
+      "max_linear": 2
+    },
+    {
+      "r": 2,
+      "s": 3,
+      "k": 2,
+      "count": 458,
+      "over_rs": 0,
+      "linear": 136,
+      "max_shapes": 4,
+      "max_linear": 4
+    },
+    {
+      "r": 2,
+      "s": 3,
+      "k": 3,
+      "count": 8178,
+      "over_rs": 0,
+      "linear": 190,
+      "max_shapes": 6,
+      "max_linear": 6
+    },
+    {
+      "r": 2,
+      "s": 4,
+      "k": 1,
+      "count": 15,
+      "over_rs": 0,
+      "linear": 15,
+      "max_shapes": 2,
+      "max_linear": 2
+    },
+    {
+      "r": 2,
+      "s": 4,
+      "k": 2,
+      "count": 3805,
+      "over_rs": 0,
+      "linear": 843,
+      "max_shapes": 4,
+      "max_linear": 4
+    },
+    {
+      "r": 3,
+      "s": 3,
+      "k": 1,
+      "count": 25,
+      "over_rs": 0,
+      "linear": 25,
+      "max_shapes": 3,
+      "max_linear": 3
+    },
+    {
+      "r": 3,
+      "s": 3,
+      "k": 2,
+      "count": 7997,
+      "over_rs": 0,
+      "linear": 2221,
+      "max_shapes": 6,
+      "max_linear": 6
+    },
+    {
+      "r": 3,
+      "s": 4,
+      "k": 1,
+      "count": 79,
+      "over_rs": 0,
+      "linear": 79,
+      "max_shapes": 3,
+      "max_linear": 3
+    },
+    {
+      "r": 3,
+      "s": 4,
+      "k": 2,
+      "count": 124262,
+      "over_rs": 0,
+      "linear": 29323,
+      "max_shapes": 6,
+      "max_linear": 6
+    },
+    {
+      "r": 1,
+      "s": 3,
+      "k": 4,
+      "count": 239,
+      "over_rs": 168,
+      "linear": 5,
+      "max_shapes": 4,
+      "max_linear": 3
+    },
+    {
+      "r": 1,
+      "s": 3,
+      "k": 5,
+      "count": 641,
+      "over_rs": 570,
+      "linear": 5,
+      "max_shapes": 5,
+      "max_linear": 3
+    },
+    {
+      "r": 1,
+      "s": 3,
+      "k": 6,
+      "count": 1484,
+      "over_rs": 1413,
+      "linear": 5,
+      "max_shapes": 6,
+      "max_linear": 3
+    }
+  ]
+}

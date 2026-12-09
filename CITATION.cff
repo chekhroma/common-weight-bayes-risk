@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Reproducibility code: Sharp efficiency bounds for common-weight Bayes risk inequalities in Gaussian mixtures"
+authors:
+  - family-names: Chekhmestruk
+    given-names: Roman
+    affiliation: Vinnytsia National Technical University
+    orcid: "https://orcid.org/0000-0002-5362-8796"
+version: "1.0.0"
+date-released: 2026-12-09
+license: MIT
