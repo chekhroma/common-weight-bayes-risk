@@ -1,0 +1,15 @@
+{
+  "title": "Reproducibility code: Sharp efficiency bounds for common-weight Bayes risk inequalities in Gaussian mixtures",
+  "upload_type": "software",
+  "description": "Code, synthetic inputs, certified interval bounds and exact transportation certificates reproducing the numerical results, Table 1 and Figures 1-2 of the paper 'Sharp efficiency bounds for common-weight Bayes risk inequalities in Gaussian mixtures'. Requires Python 3.13; run python repro/run_checks.py.",
+  "creators": [
+    {
+      "name": "Chekhmestruk, Roman",
+      "affiliation": "Vinnytsia National Technical University",
+      "orcid": "0000-0002-5362-8796"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["Bayes risk", "Gaussian mixtures", "minimax transportation", "interval arithmetic", "reproducibility"],
+  "access_right": "open"
+}
